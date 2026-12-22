@@ -1,0 +1,31 @@
+{
+  "title": "Replication code for Stability of fairness-profit trade-offs in peer-to-peer credit scoring under temporal shift",
+  "upload_type": "software",
+  "description": "Replication code for the Master's thesis on fairness-profit trade-offs in peer-to-peer credit scoring under temporal shift. Reproduces the analysis on granted Bondora loans across training, out-of-time, and COVID windows, and compares frozen and retrained logistic regression and XGBoost models. The Bondora loan book and the thesis manuscript are not redistributed.",
+  "creators": [
+    {
+      "name": "Salomon, Max",
+      "affiliation": "Universite libre de Bruxelles (Solvay Brussels School of Economics and Management)"
+    }
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "credit scoring",
+    "algorithmic fairness",
+    "equal opportunity",
+    "temporal shift",
+    "peer-to-peer lending",
+    "Bondora",
+    "replication package"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/maxxsaa/stability-profit-fairness-thesis",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}
